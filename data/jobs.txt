@@ -1,0 +1,601 @@
+# One job per block. Keys: ID, Dept, Job, Line, Trigger, Inputs (split by ;), Answer, Rules (split by |), Output, Checks (split by |), Never (split by |)
+
+ID: J01
+Dept: Sales
+Job: Reply to new enquiries
+Line: Draft a first reply to every new enquiry from your website form or inbox.
+Trigger: A new enquiry arrives.
+Inputs: the enquiry text; your service list with prices; your booking link or next step
+Answer: your service list, prices and the way you like to greet people
+Rules: Answer the question they asked before anything else | Offer one next step only | Quote only prices that appear in the service list
+Output: A draft email under 120 words that ends with the one next step
+Checks: Does it answer what they asked? | Is every price and date in your list? | Is there exactly one next step?
+Never: Send anything without approval | Promise a delivery date that is not in the list
+
+ID: J02
+Dept: Sales
+Job: Sort new leads as hot, warm or not a fit
+Line: Label each new lead using your own written rules and say which rule decided it.
+Trigger: A new lead arrives in your inbox, form or CRM.
+Inputs: the lead details; your ideal customer rules; your list of reasons to say no
+Answer: your numbered ideal customer rules and your list of reasons to say no
+Rules: Use only the numbered rules | When two rules clash, mark the lead for a person | Show the rule number behind every label
+Output: A label, the rule numbers and one line of why
+Checks: Does every label name a rule? | Do 3 random labels match what you would decide? | Are the unsure ones flagged?
+Never: Reject a lead on a guess | Label a lead from the company name alone
+
+ID: J03
+Dept: Sales
+Job: Follow up on quotes that went quiet
+Line: Draft a short follow up for every quote with no reply after a set number of days.
+Trigger: A quote has had no reply for the number of days you choose.
+Inputs: the quote details; the date it was sent; the earlier messages
+Answer: your follow up rules: how many days, how many follow ups, your tone
+Rules: Send at most one follow up per quote per week | Mention one specific item from the quote | Ask one easy question
+Output: A draft message under 80 words
+Checks: Does it match the quote? | Is it different from the last follow up? | Is there one easy question?
+Never: Invent a discount | Write to anyone who said stop
+
+ID: J04
+Dept: Sales
+Job: Prepare a one page brief before a sales call
+Line: Turn the company's website text and your past emails into one page to read before the call.
+Trigger: A call is booked.
+Inputs: the company website text you paste in; past emails with them; your offer sheet
+Answer: your offer sheet and the 3 questions you always ask
+Rules: Use only facts that appear in the pasted material | Mark anything unsure with a question mark | End with 3 questions to ask on the call
+Output: One page: who they are, what they may need, 3 questions
+Checks: Can you find every fact in the pasted text? | Do the questions fit your offer? | Is it one page?
+Never: State facts about a person that are not in the material | Guess their revenue or size
+
+ID: J05
+Dept: Sales
+Job: Write call summaries and next steps
+Line: Turn a call transcript or notes into a summary, owners and dates.
+Trigger: A call ends and the notes or transcript are saved.
+Inputs: the transcript or notes; the names of the people on the call; your list of pipeline stages
+Answer: your list of pipeline stages and your summary format
+Rules: List decisions, open questions, owners and dates in that order | Copy every number exactly as said | Propose a stage only from your list
+Output: A summary, a task list with owners and a proposed stage
+Checks: Do the numbers match the transcript? | Does every task have an owner? | Is the stage on your list?
+Never: Invent a date nobody said | Change a number to make it round
+
+ID: J06
+Dept: Sales
+Job: Update CRM fields after a call
+Line: Turn call notes into the exact fields your CRM needs.
+Trigger: Call notes are saved.
+Inputs: the call notes; your CRM field list with allowed values; the current record
+Answer: your CRM field list with the allowed values for each field
+Rules: Fill a field only when the notes support it | Leave it blank when unsure | Use only allowed values
+Output: A table of field, value and the sentence in the notes that supports it
+Checks: Is every value allowed? | Does each value have a supporting sentence? | Were blanks left blank?
+Never: Overwrite a field with a guess | Add a field that is not in your list
+
+ID: J07
+Dept: Sales
+Job: Draft proposals from your own template
+Line: Fill your proposal template from the scope notes and your price list.
+Trigger: A lead says yes to a quote.
+Inputs: the scope notes; your proposal template; your price list
+Answer: your proposal template and your price list
+Rules: Keep the template sections in order | Take every price from the list | List missing scope as open questions at the top
+Output: A full proposal draft plus a short list of open questions
+Checks: Does every price match the list? | Are the open questions real? | Are all sections in order?
+Never: Add terms that are not in your template | Invent scope the notes do not mention
+
+ID: J08
+Dept: Sales
+Job: Write the welcome and next steps email when a deal closes
+Line: Draft the welcome email that tells a new customer exactly what happens next.
+Trigger: A deal is marked won.
+Inputs: the deal details; your onboarding steps; the name of the person who will help them
+Answer: your onboarding steps and the way you welcome customers
+Rules: List the next 3 steps with dates where you have them | Name one person to contact | Keep it under 150 words
+Output: A draft welcome email
+Checks: Are the steps the ones in your list? | Is the contact right? | Are the dates real?
+Never: Promise anything that is not in the deal | Send before a person approves
+
+ID: J09
+Dept: Sales
+Job: Turn lost deals into one reason and one lesson each
+Line: Read your notes on lost deals and give one clear reason and one lesson per deal.
+Trigger: A deal is marked lost, or once a month for all lost deals.
+Inputs: the notes on each lost deal; your list of loss reasons
+Answer: your list of loss reasons
+Rules: Choose the reason only from your list | Quote the line in the notes that supports it | Mark deals with no clear reason as unknown
+Output: A table of deal, reason, supporting line and one lesson
+Checks: Is every reason on your list? | Does every row quote the notes? | Are unknown deals marked unknown?
+Never: Blame a person | Invent a reason when the notes are silent
+
+ID: J10
+Dept: Marketing
+Job: Turn one long recording into 5 social posts
+Line: Pull 5 post ideas from a call, talk or video transcript in your own voice.
+Trigger: You record a talk, a call you may share, or a video.
+Inputs: the transcript; 5 posts you liked from your own past; your list of topics to avoid
+Answer: your 5 favourite past posts and your list of topics to avoid
+Rules: Use ideas that appear in the transcript | Match the length and tone of your examples | Keep each post to one idea
+Output: 5 draft posts with the transcript line each came from
+Checks: Does each post come from the transcript? | Does it sound like you? | Is there one idea per post?
+Never: Add facts or numbers that are not in the transcript | Post anything without approval
+
+ID: J11
+Dept: Marketing
+Job: Draft the weekly email newsletter from your own notes
+Line: Turn your week's notes into a draft newsletter in your usual format.
+Trigger: Your weekly newsletter day.
+Inputs: your notes from the week; the last 3 newsletters; your list of links
+Answer: your last 3 newsletters and your standard sections
+Rules: Use your standard sections in order | Use only the notes and links provided | Keep the subject line under 50 characters
+Output: A full draft with 3 subject line options
+Checks: Are all facts from your notes? | Do all links come from your list? | Are the sections in order?
+Never: Invent news | Add a link that you did not provide
+
+ID: J12
+Dept: Marketing
+Job: Draft replies to comments in your voice
+Line: Write short replies to comments on your posts so you can approve them in one pass.
+Trigger: New comments arrive on your posts.
+Inputs: the comment text; the post text; 10 past replies you liked
+Answer: your 10 favourite past replies and your list of topics to send to a person
+Rules: Reply in 1 to 2 sentences | Thank people by name only if the name is shown | Pass complaints and legal topics to a person
+Output: A draft reply per comment, or the label SEND TO A PERSON
+Checks: Would you say this? | Did complaints go to a person? | Is it short?
+Never: Argue with anyone | Share a link or an offer that is not in your list
+
+ID: J13
+Dept: Marketing
+Job: Write product or service descriptions from specs
+Line: Turn a spec sheet into clear descriptions for your website or shop.
+Trigger: A new product or service is added.
+Inputs: the spec sheet; 3 descriptions you like; the length you want
+Answer: your 3 favourite descriptions and your list of banned words
+Rules: Use only facts from the spec sheet | Lead with what the customer gets | Stay inside the length
+Output: A description plus a list of facts used
+Checks: Is every fact in the spec sheet? | Are banned words avoided? | Is it the right length?
+Never: Add features that are not in the spec | Make health or legal claims
+
+ID: J14
+Dept: Marketing
+Job: Turn a case study into a one page summary
+Line: Shorten a customer story into one page you can send to prospects.
+Trigger: A case study is approved for sharing.
+Inputs: the full case study; the customer's approval note; your one page format
+Answer: your one page format and the customer's approval note
+Rules: Keep every number exactly as written | Use the customer's own words in quotes only if they are in the original | Follow your one page format
+Output: A one page summary and a list of every number used
+Checks: Do all numbers match the original? | Are quotes real? | Does it follow the format?
+Never: Name a customer without approval | Round or improve a result
+
+ID: J15
+Dept: Marketing
+Job: Write ad variations from your offer sheet
+Line: Create five versions of an ad from the same offer so you can test them.
+Trigger: You plan a new ad.
+Inputs: the offer sheet; the ad rules of the platform; your best past ad
+Answer: your offer sheet, your best past ad and the platform's ad rules
+Rules: Use only claims in the offer sheet | Change the angle, not the offer | Stay inside the platform's length limits
+Output: 5 ad versions each with a one line note on the angle
+Checks: Are all claims in the offer sheet? | Are the angles different? | Are they inside the limits?
+Never: Promise a result you cannot prove | Use a competitor's name
+
+ID: J16
+Dept: Marketing
+Job: Check your content against your own claim rules
+Line: Read a draft and flag every claim that needs a source or approval.
+Trigger: A draft is ready to publish.
+Inputs: the draft; your claim rules; your list of approved sources
+Answer: your claim rules and your list of approved sources
+Rules: Flag every number, comparison and guarantee | Match each flagged claim to an approved source or mark it unsourced | Do not rewrite the draft
+Output: A list of flagged claims with source or UNSOURCED
+Checks: Did it catch every number? | Are matched sources really approved? | Did it leave the draft alone?
+Never: Approve a claim yourself | Make up a source
+
+ID: J17
+Dept: Marketing
+Job: Build a monthly content calendar from your own topic list
+Line: Lay out a month of posts using the topics and dates you already have.
+Trigger: The last week of each month.
+Inputs: your topic list; your key dates for the month; how often you post
+Answer: your topic list and posting rhythm
+Rules: Use only topics from your list | Place key dates first | Do not repeat a topic inside 7 days
+Output: A calendar table of date, channel and topic
+Checks: Are all topics yours? | Are key dates placed? | Is the rhythm right?
+Never: Add topics you did not list | Schedule anything live
+
+ID: J18
+Dept: Customer support
+Job: Draft replies to common customer emails
+Line: Write the first reply to questions you answer again and again.
+Trigger: A customer email arrives.
+Inputs: the email; your answers to common questions; your tone examples
+Answer: your common question answers and 5 past replies you liked
+Rules: Use only the answers in your list | If the question is not in the list, label it SEND TO A PERSON | Keep it friendly and short
+Output: A draft reply or SEND TO A PERSON
+Checks: Does it match your list? | Did new questions go to a person? | Is it short and kind?
+Never: Guess an answer | Promise a refund or a date
+
+ID: J19
+Dept: Customer support
+Job: Sort the support inbox by type and urgency
+Line: Label every new message by type and urgency using your own definitions.
+Trigger: New messages arrive.
+Inputs: the messages; your list of types; your urgency definitions
+Answer: your list of types and your urgency definitions
+Rules: Use only your types | Use only your urgency levels | Mark unsure messages UNSURE
+Output: A table of message, type, urgency and the reason in 6 words
+Checks: Do 5 random labels match yours? | Are urgent items really urgent? | Are unsure ones marked?
+Never: Close a message | Reply to a message
+
+ID: J20
+Dept: Customer support
+Job: Shorten a long email thread to 5 lines
+Line: Summarise a thread so a new person can pick it up in 30 seconds.
+Trigger: A thread is handed to someone new.
+Inputs: the full thread; the customer record
+Answer: your 5 line summary format
+Rules: State the problem, what was tried, what was promised, what is open and who owns it | Keep dates and amounts exactly | Quote promises in the customer's words
+Output: A 5 line summary
+Checks: Are dates and amounts exact? | Are all promises included? | Does the owner exist?
+Never: Add opinions | Drop a promise
+
+ID: J21
+Dept: Customer support
+Job: Write the refund or return reply from your policy
+Line: Draft the reply that applies your refund policy to one request.
+Trigger: A refund or return request arrives.
+Inputs: the request; the order record; your refund policy
+Answer: your refund policy
+Rules: Quote the policy sentence you applied | If the request is outside the policy, label it SEND TO A PERSON | Use the order dates exactly
+Output: A draft reply and the policy sentence used
+Checks: Is the policy sentence real? | Do the dates match the order? | Did edge cases go to a person?
+Never: Grant an exception | Mention a refund that is not in the policy
+
+ID: J22
+Dept: Customer support
+Job: Turn solved tickets into help articles
+Line: Convert a solved ticket into a short help article for your site.
+Trigger: A ticket is marked solved and tagged as useful.
+Inputs: the ticket thread; your article format; your product names list
+Answer: your article format and product names list
+Rules: Remove names and private details | Write the steps in the order that fixed it | Use your product names exactly
+Output: A help article draft with title and steps
+Checks: Are private details gone? | Do the steps work in order? | Are product names right?
+Never: Include a customer's name or order number | Add steps that were not in the ticket
+
+ID: J23
+Dept: Customer support
+Job: List the top 5 repeated problems every week
+Line: Read the week's tickets and list the five problems that came up most.
+Trigger: End of each week.
+Inputs: the week's tickets; your list of problem types
+Answer: your list of problem types
+Rules: Count by problem type from your list | Show the count next to each | Quote one real example per problem
+Output: A top 5 list with counts and examples
+Checks: Do the counts match a quick manual count? | Are examples real? | Are the types yours?
+Never: Round counts | Invent an example
+
+ID: J24
+Dept: Customer support
+Job: Draft replies to customers who write in another language
+Line: Write the reply in the customer's language and add a plain version in your language to check.
+Trigger: A message arrives in a language your team does not read.
+Inputs: the message; your answers list; the languages you support
+Answer: your answers list and your list of supported languages
+Rules: Reply in the customer's language | Give a plain version in your language beside it | Pass legal or medical topics to a person
+Output: The draft reply plus your language version
+Checks: Does your language version match the draft? | Is the answer from your list? | Did sensitive topics go to a person?
+Never: Send without approval | Change a fact when translating
+
+ID: J25
+Dept: Customer support
+Job: Write the handover note when a customer moves to someone new
+Line: Prepare a note that tells the next person everything they need.
+Trigger: A customer is reassigned.
+Inputs: the customer record; the last 10 messages; open promises
+Answer: your handover note format
+Rules: List open promises first with dates | Then history in 5 lines | Then how the customer likes to be contacted if it is recorded
+Output: A one page handover note
+Checks: Are all open promises present? | Are dates exact? | Is the contact preference in the record?
+Never: Include opinions about the customer | Invent a preference
+
+ID: J26
+Dept: Finance and admin
+Job: Draft reminders for overdue invoices
+Line: Write a polite reminder for each overdue invoice with the exact amount and date.
+Trigger: An invoice passes its due date.
+Inputs: the invoice list with amounts and dates; your reminder tone examples; your payment link
+Answer: your reminder rules: days overdue, tone and who is never chased
+Rules: State the exact amount and the due date | Be polite until your final notice rule applies | Never chase accounts on your do not chase list
+Output: A draft reminder per overdue invoice
+Checks: Do the amount and date match the invoice? | Is anyone on the do not chase list included? | Is the tone right for the days overdue?
+Never: Threaten action | Send anything without approval
+
+ID: J27
+Dept: Finance and admin
+Job: Sort expense receipts into your categories
+Line: Read receipts and label each with your category and the amount.
+Trigger: New receipts are uploaded.
+Inputs: the receipt text or photos; your category list; your rules for what is not allowed
+Answer: your category list and your not allowed rules
+Rules: Use only your categories | Copy the amount and date exactly | Mark unreadable receipts UNREADABLE
+Output: A table of date, supplier, amount, category and flag
+Checks: Do 5 random amounts match the receipts? | Are all categories yours? | Are unreadable ones flagged?
+Never: Guess a missing amount | Approve an expense
+
+ID: J28
+Dept: Finance and admin
+Job: Match invoices to purchase orders
+Line: Compare each supplier invoice to its purchase order and list differences.
+Trigger: A supplier invoice arrives.
+Inputs: the invoice; the purchase order; your tolerance for small differences
+Answer: your matching rules and tolerance
+Rules: Compare item, quantity and price line by line | Flag any difference above your tolerance | List missing items on either side
+Output: A match report: matched, different, missing
+Checks: Does every flagged line really differ? | Did it miss a difference when you check 3 lines? | Is the tolerance applied?
+Never: Approve payment | Change an invoice
+
+ID: J29
+Dept: Finance and admin
+Job: Summarise monthly spend by supplier
+Line: Turn a bank or accounting export into a spend by supplier table.
+Trigger: The last working day of each month.
+Inputs: the transaction export; your supplier name list; the last month's table
+Answer: your supplier name list and last month's table
+Rules: Group transactions by supplier from your list | Put unknown names in a separate list | Compare each total to last month
+Output: A table of supplier, total, change and a list of unknown names
+Checks: Does the grand total match the export? | Are unknown names separate? | Are changes correct?
+Never: Merge suppliers you did not list | Round totals
+
+ID: J30
+Dept: Finance and admin
+Job: Fill repeat forms from a customer record
+Line: Fill a form you complete many times using the record you already keep.
+Trigger: A form is needed for a customer.
+Inputs: the customer record; the blank form fields; your field rules
+Answer: your field rules and which fields must stay blank
+Rules: Copy values exactly from the record | Leave a field blank if the record has no value | Never fill signature or date fields
+Output: A list of field and value, with blanks marked
+Checks: Does every value match the record? | Are blanks blank? | Are signature fields empty?
+Never: Guess a value | Submit the form
+
+ID: J31
+Dept: Finance and admin
+Job: Pull key dates and duties from a contract
+Line: Read a contract and list dates, amounts and duties for a person to confirm. This is not legal advice.
+Trigger: A contract is signed or renewed.
+Inputs: the contract text; your list of things to extract
+Answer: your list of things to extract and who reviews contracts
+Rules: Quote the sentence behind every item | Mark unclear terms UNCLEAR | Give dates in one format
+Output: A table of item, quote and page
+Checks: Is every quote real? | Are dates right? | Are unclear terms marked?
+Never: Give legal advice | Say a contract is safe
+
+ID: J32
+Dept: Finance and admin
+Job: Check timesheets for missing or odd entries
+Line: Flag timesheets that are empty, too long or inconsistent before payroll runs.
+Trigger: Before each payroll run.
+Inputs: the timesheet export; your rules for hours per day and week
+Answer: your timesheet rules
+Rules: Flag days above your limit | Flag missing days for people scheduled to work | Do not change any entry
+Output: A list of flagged entries with the rule used
+Checks: Does each flag break a rule? | Did it miss one you can see? | Were entries left unchanged?
+Never: Edit a timesheet | Decide anyone's pay
+
+ID: J33
+Dept: Finance and admin
+Job: Propose meeting times from your availability notes
+Line: Suggest three times for a meeting using the availability you wrote down.
+Trigger: Someone asks to book a meeting.
+Inputs: the request; your availability notes; your meeting length rules
+Answer: your availability notes and meeting length rules
+Rules: Offer 3 options inside your availability | Respect your buffer rule | Include the time zone
+Output: A draft reply with 3 time options
+Checks: Are all times inside your availability? | Is the time zone right? | Is the buffer kept?
+Never: Book anything | Offer a time outside your notes
+
+ID: J34
+Dept: Finance and admin
+Job: Draft the weekly admin digest of what is due
+Line: Build one list of what is due this week from your lists and calendar notes.
+Trigger: Monday morning.
+Inputs: your task list; your calendar notes; your recurring duties list
+Answer: your recurring duties list
+Rules: Sort by due date | Put overdue items first | Add the owner of each item
+Output: One page digest
+Checks: Is anything overdue missing? | Are owners named? | Are dates right?
+Never: Mark a task done | Invent a deadline
+
+ID: J35
+Dept: Operations
+Job: Write procedures from a recorded walkthrough
+Line: Turn a transcript of someone doing a task into a step by step procedure.
+Trigger: Someone records themselves doing a task.
+Inputs: the transcript; your procedure format; your tool names list
+Answer: your procedure format and tool names list
+Rules: Number every step | Use tool names exactly | Mark any step the speaker skipped as MISSING
+Output: A numbered procedure with a MISSING list
+Checks: Can a new person follow it? | Are tool names right? | Are gaps marked?
+Never: Add steps nobody described | Change a tool name
+
+ID: J36
+Dept: Operations
+Job: Turn supplier emails into an order list
+Line: Read supplier emails and list what is ordered, when and for how much.
+Trigger: A supplier email arrives.
+Inputs: the email; your open orders list
+Answer: your open orders list format
+Rules: List item, quantity, price and date | Mark anything that differs from the open order | Never merge two orders
+Output: An order table and a list of differences
+Checks: Do quantities match the email? | Are differences real? | Is each order separate?
+Never: Confirm an order | Change a price
+
+ID: J37
+Dept: Operations
+Job: Check delivery confirmations against orders
+Line: Compare what arrived with what you ordered and list what is missing.
+Trigger: A delivery arrives.
+Inputs: the delivery note; the order; your tolerance rules
+Answer: your tolerance rules for short or damaged deliveries
+Rules: Compare item and quantity | List missing and extra items | Mark damaged items from the notes only
+Output: A table of item, ordered, received and status
+Checks: Do counts match? | Are missing items real? | Are damaged items from the notes?
+Never: Accept a delivery | Contact the supplier
+
+ID: J38
+Dept: Operations
+Job: Draft the daily job schedule
+Line: Build a first draft of tomorrow's schedule from the jobs and who is available.
+Trigger: The end of each working day.
+Inputs: tomorrow's jobs; staff availability; your scheduling rules
+Answer: your scheduling rules: skills, travel time, breaks
+Rules: Match each job to a person with the right skill | Keep travel time between jobs | Flag any job that does not fit
+Output: A schedule table plus a list of jobs that do not fit
+Checks: Does each person have the skill? | Is travel time kept? | Are unfitting jobs flagged?
+Never: Send the schedule to staff | Break a rule to make it fit
+
+ID: J39
+Dept: Operations
+Job: Check finished work against your checklist
+Line: Compare photos or notes from a finished job with your quality checklist.
+Trigger: A job is marked finished.
+Inputs: the photos or notes; your quality checklist
+Answer: your quality checklist
+Rules: Go through the checklist line by line | Mark each line PASS, FAIL or CANNOT SEE | Only use what the photos or notes show
+Output: A checklist with PASS, FAIL or CANNOT SEE per line
+Checks: Does every PASS have evidence? | Are CANNOT SEE lines honest? | Is the list complete?
+Never: Pass a line without evidence | Sign off the job
+
+ID: J40
+Dept: Operations
+Job: List what to reorder from stock counts
+Line: Compare stock counts with your minimum levels and list what to reorder.
+Trigger: After a stock count.
+Inputs: the stock count; your minimum levels; your supplier list
+Answer: your minimum levels and reorder quantities
+Rules: List items at or below the minimum | Use your reorder quantity | Group by supplier
+Output: A reorder list per supplier
+Checks: Is each item really below the minimum? | Are quantities yours? | Are suppliers right?
+Never: Place an order | Change a minimum level
+
+ID: J41
+Dept: Operations
+Job: Draft quotes for repeat jobs from past quotes
+Line: Build a first quote for a job like one you have done before.
+Trigger: A request comes in for a familiar type of job.
+Inputs: the request; 3 similar past quotes; your price list
+Answer: your price list and your quote template
+Rules: Use the closest past quote as the base | Take prices from the current price list | List every difference from the past job
+Output: A draft quote and a list of differences
+Checks: Are prices current? | Are differences listed? | Is the template followed?
+Never: Reuse an old price | Send the quote
+
+ID: J42
+Dept: Operations
+Job: Turn rough notes into a clean incident report
+Line: Write a plain incident report from the notes taken at the time.
+Trigger: An incident happens and notes exist.
+Inputs: the rough notes; your incident report format
+Answer: your incident report format
+Rules: Put events in time order | Quote times and names exactly as in the notes | Mark gaps as NOT RECORDED
+Output: A clean report with a NOT RECORDED list
+Checks: Is the order right? | Are times exact? | Are gaps marked?
+Never: Add causes nobody noted | Assign blame
+
+ID: J43
+Dept: Hiring and people
+Job: Screen CVs against your written must have list
+Line: Compare each CV with your must have list and show the evidence. A person always decides.
+Trigger: A CV arrives.
+Inputs: the CV text; the role's must have list
+Answer: your must have list written without reference to age, gender, race or other protected traits
+Rules: Check each must have and quote the evidence | Say NOT FOUND when the CV does not show it | Never reject, only recommend a person look
+Output: A table of must have, evidence and status
+Checks: Is every quote in the CV? | Were NOT FOUND items really absent? | Are only job skills used?
+Never: Reject a candidate | Use name, age, photo, address or other personal traits
+
+ID: J44
+Dept: Hiring and people
+Job: Write a job post from a role brief
+Line: Turn your notes about a role into a clear job post.
+Trigger: You open a role.
+Inputs: the role brief; your company description; your job post format
+Answer: your job post format and company description
+Rules: Use only duties and requirements in the brief | Put pay in only if the brief states it | Avoid words in your banned list
+Output: A job post draft
+Checks: Are all duties from the brief? | Is pay only if stated? | Are banned words absent?
+Never: Add benefits you did not list | Add requirements that exclude people without reason
+
+ID: J45
+Dept: Hiring and people
+Job: Draft interview questions for a role
+Line: Write the same structured questions for every candidate for one role.
+Trigger: You schedule interviews.
+Inputs: the job description; your scoring scale
+Answer: your scoring scale
+Rules: Ask about the duties in the job description | Give each question a 1 to 5 scoring guide | Use the same questions for every candidate
+Output: 8 questions with scoring guides
+Checks: Does each question match a duty? | Does each have a scoring guide? | Are they legal to ask where you operate?
+Never: Ask about family, age, health or other protected topics | Rank people
+
+ID: J46
+Dept: Hiring and people
+Job: Write the first week plan email for a new hire
+Line: Send a new person a clear plan for their first week.
+Trigger: A new hire accepts the offer.
+Inputs: the start date; your onboarding checklist; the manager's name
+Answer: your onboarding checklist
+Rules: List day by day | Name who they meet and when | Include what to bring
+Output: A draft email
+Checks: Are all days from your checklist? | Are names right? | Is the start date correct?
+Never: Share pay or private details | Send before a person approves
+
+ID: J47
+Dept: Reporting and research
+Job: Summarise the weekly numbers from a spreadsheet export
+Line: Turn your weekly export into 5 lines a busy person can read.
+Trigger: End of each week.
+Inputs: the export; last week's numbers; the 5 numbers you care about
+Answer: your 5 numbers and how you define each
+Rules: Report only your 5 numbers | Show change against last week | Copy every figure exactly
+Output: 5 lines with number, change and one plain note
+Checks: Do figures match the export? | Is the change right? | Are only your 5 numbers used?
+Never: Explain why a number moved without evidence | Round figures
+
+ID: J48
+Dept: Reporting and research
+Job: Write a monthly note on competitor pages you paste in
+Line: Compare competitor pages you paste in with last month's copies and list what changed.
+Trigger: Once a month.
+Inputs: this month's pasted pages; last month's pasted pages; the list of things you watch
+Answer: your list of things you watch, such as prices and offers
+Rules: Report only changes in the things you watch | Quote the old and new text | Say NO CHANGE when nothing changed
+Output: A table of competitor, old text, new text
+Checks: Are quotes exact? | Did it miss a change you can see? | Are unchanged pages marked?
+Never: Guess what a competitor plans | Use a page you did not paste
+
+ID: J49
+Dept: Reporting and research
+Job: Find themes in customer feedback
+Line: Read reviews or survey answers and list the themes with real quotes.
+Trigger: You collect new feedback.
+Inputs: the feedback text; your list of themes
+Answer: your list of themes
+Rules: Group by your themes first | Put unmatched comments in an OTHER list | Show a count and one real quote per theme
+Output: A table of theme, count and quote
+Checks: Do the counts match a quick count? | Are quotes real? | Is OTHER separate?
+Never: Invent a theme without quotes | Change a quote
+
+ID: J50
+Dept: Reporting and research
+Job: Turn meeting notes into an action list
+Line: Pull decisions, tasks and owners out of meeting notes.
+Trigger: A meeting ends and notes exist.
+Inputs: the meeting notes; the attendee list
+Answer: your action list format
+Rules: List decisions, then tasks with an owner and a date | Mark a task with no owner as NO OWNER | Copy dates exactly
+Output: A decision list and a task table
+Checks: Does every task have an owner or NO OWNER? | Are dates exact? | Are all decisions present?
+Never: Assign a task to someone who was not named | Invent a date

@@ -1,0 +1,13 @@
+job,runs_per_week,minutes_per_run,hourly_cost,ai_share,check_minutes,setup_hours,monthly_ai_cost,T01,T02,T03,T04,T05,T06,T07,T08,T09,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25
+Reply to new enquiries,40,8,35,0.7,1,6,30,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y
+Chase overdue invoices,25,6,35,0.8,1,4,30,y,y,y,y,y,y,y,n,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,n,y
+Answer common customer questions,50,5,30,0.7,1,6,30,y,y,y,y,y,y,y,y,y,y,y,y,n,y,y,y,y,y,y,y,y,y,y,y,n
+Sort supplier emails into orders,60,4,35,0.8,1,5,30,y,y,y,y,y,y,n,y,y,n,y,y,y,n,y,y,y,y,y,y,y,y,y,y,y
+Write call summaries and next steps,30,9,35,0.8,1,5,30,y,y,y,y,y,y,y,y,y,y,y,n,y,y,y,y,n,y,y,y,y,y,y,y,y
+Fill repeat forms from records,22,7,30,0.9,1,4,30,y,y,y,y,y,y,y,y,y,y,n,y,y,y,y,y,y,n,y,y,y,y,y,y,n
+Check finished work from photos,20,10,45,0.6,4,8,30,y,y,n,y,n,y,y,y,y,y,y,y,y,n,y,y,y,n,y,y,y,y,y,y,y
+Draft quotes from past quotes,15,25,45,0.6,3,8,30,n,y,y,y,y,y,y,y,n,y,y,n,y,y,y,y,n,y,y,y,y,y,y,y,y
+Draft the daily job schedule,5,40,45,0.5,5,10,30,n,n,y,y,y,y,y,y,n,y,y,y,n,y,y,y,y,y,y,y,y,y,y,y,y
+Screen job applicants,12,15,35,0.5,4,8,30,n,n,y,y,y,y,y,y,y,y,n,y,y,y,y,y,y,y,n,y,y,n,y,y,y
+Weekly numbers summary,1,45,45,0.8,5,3,30,n,y,y,y,n,y,n,n,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y,y
+Write social posts,3,30,35,0.6,3,4,30,n,n,y,y,y,y,y,y,y,n,y,y,y,y,y,n,y,y,y,y,y,y,y,n,y

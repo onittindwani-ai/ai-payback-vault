@@ -1,0 +1,8 @@
+.env
+*.key
+my-jobs.csv
+results/*
+!results/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
